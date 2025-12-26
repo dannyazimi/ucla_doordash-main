@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+      "baseUrl": ".", // Root of your project
+      "paths": {
+        "@/*": ["src/*"] // Allows you to use "@/components/..." instead of relative paths
+      }
+    },
+    "include": ["src"]
+  }
